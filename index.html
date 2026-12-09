@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="claude:search" content="A free calculator for home daycare providers that works out the time-space percentage for IRS Form 8829 and estimates the standard meal allowance. You enter hours, weeks, home square footage and daycare-only rooms, and it shows the business-use percentage, a Form 8829 statement and meal totals. Also called a family child care tax calculator.">
+<title>Home Daycare Time-Space Percentage Calculator (2026)</title>
+<meta name="description" content="Free time-space percentage calculator for home daycare providers. Get your Form 8829 business-use %, including daycare-only rooms, plus your 2026 meal allowance.">
+<link rel="canonical" href="https://gravyall0va.github.io/daycare-tax-calculator/">
+<meta property="og:title" content="Free Time-Space Percentage Calculator for Home Daycare (2026)">
+<meta property="og:description" content="Work out your Form 8829 business-use percentage and 2026 IRS meal allowance in one minute.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gravyall0va.github.io/daycare-tax-calculator/">
+<meta name="robots" content="index,follow">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Time-Space Percentage Calculator for Home Daycare","url":"https://gravyall0va.github.io/daycare-tax-calculator/","dateModified":"2026-12-09","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is the time-space percentage for home daycare?","acceptedAnswer":{"@type":"Answer","text":"It is the share of your home's costs you can deduct as a family child care provider. Multiply the percentage of hours your home is used for daycare by the percentage of floor space used for daycare. It goes on line 7 of IRS Form 8829."}},
+{"@type":"Question","name":"How many hours are in a year for Form 8829?","acceptedAnswer":{"@type":"Answer","text":"8,760 hours for a full year (24 hours times 365 days). If you started or stopped daycare during the year, use 24 times the number of days your home was available for daycare."}},
+{"@type":"Question","name":"What if a room is used only for daycare?","acceptedAnswer":{"@type":"Answer","text":"Rooms used exclusively for daycare count at 100%. Add that area's percentage of the home to the partly-used area's percentage multiplied by your time percentage, and attach a statement showing the computation to Form 8829."}},
+{"@type":"Question","name":"What are the 2026 standard meal allowance rates for daycare providers?","acceptedAnswer":{"@type":"Answer","text":"In the lower 48 states: breakfast $1.70, lunch or dinner $3.22 and snack $0.96 per eligible child, for up to one breakfast, one lunch, one dinner and three snacks a day. These match the USDA CACFP Tier I day care home rates in effect on December 31, 2025. If the food program reimbursed you for a meal, you can only deduct the amount above the reimbursement."}},
+{"@type":"Question","name":"What are the 2027 rates?","acceptedAnswer":{"@type":"Answer","text":"In the lower 48 states: breakfast $1.74, lunch or dinner $3.31 and snack $0.98, the CACFP Tier I rates for July 2026 to June 2027."}}]}]}
+</script>
+<style>
+:root{--dark:#27465e;--mid:#3f7cac;--light:#eaf2f8;--cream:#fffaee;--gold:#d4a017}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Arial,sans-serif;color:#222;background:var(--cream);line-height:1.55}
+header{background:var(--dark);color:#fff;padding:40px 20px 32px}header .w,main{max-width:860px;margin:0 auto}
+header p.k{color:#ffd666;font-weight:700;letter-spacing:.06em;margin:0 0 8px;font-size:14px}h1{margin:0;font-size:clamp(28px,5vw,42px);line-height:1.15}
+header p.s{margin:12px 0 0;color:#dbe7f1;font-size:18px}
+main{padding:24px 20px 60px}
+.card{background:#fff;border:1px solid #d6dee6;border-radius:16px;padding:24px;margin:20px 0}
+h2{color:var(--dark);font-size:24px;margin:0 0 12px}h3{color:var(--dark);margin:24px 0 6px}
+label{display:block;font-weight:600;margin:14px 0 6px}small{color:#666;font-weight:400}
+input,select{width:100%;padding:11px 12px;font-size:17px;border:1px solid #c3ccd6;border-radius:10px;background:#fffdf5}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.row{grid-template-columns:1fr}}
+.tabs{display:flex;gap:8px;margin:8px 0 4px}.tabs button{flex:1;padding:10px;border:1px solid var(--mid);background:#fff;color:var(--mid);border-radius:10px;font-weight:700;cursor:pointer;font-size:15px}
+.tabs button.on{background:var(--mid);color:#fff}
+.result{background:var(--light);border-radius:14px;padding:20px;margin-top:20px}
+.big{font-size:52px;font-weight:800;color:var(--dark);line-height:1}.muted{color:#555;font-size:15px}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}td{padding:7px 4px;border-bottom:1px solid #dde5ec}td:last-child{text-align:right;font-weight:700}
+.cta{background:var(--dark);color:#fff;border-radius:16px;padding:26px;margin:28px 0}.cta h2{color:#fff}.cta a{display:inline-block;background:#ffd666;color:var(--dark);font-weight:800;padding:14px 22px;border-radius:10px;text-decoration:none;margin-top:10px}
+.cta ul{margin:8px 0 0 0;padding-left:20px}
+.link{background:none;border:0;color:var(--mid);font-weight:700;text-decoration:underline;cursor:pointer;font-size:inherit;padding:0}
+.stmt{white-space:pre-wrap;background:#fff;border:1px dashed var(--mid);padding:12px;border-radius:10px;font-size:14px}
+footer{font-size:13px;color:#666;max-width:860px;margin:0 auto;padding:0 20px 40px}
+</style>
+</head>
+<body>
+<header><div class="w">
+<p class="k">FREE TOOL FOR HOME DAYCARE PROVIDERS</p>
+<h1>Time-Space Percentage Calculator for Home Daycare (2026)</h1>
+<p class="s">Work out the business-use percentage for IRS Form 8829 in a minute, the same way the form's instructions describe. Nothing you type leaves your device.</p>
+</div></header>
+<main>
+<section class="card" aria-labelledby="calc">
+<h2 id="calc">Your Time-Space percentage</h2>
+<p class="muted">Want to check it first? <button type="button" id="ex" class="link">Load the IRS Publication 587 example</button> (should show 17.12%).</p>
+<label for="year">Tax year</label>
+<select id="year"><option value="2026" selected>2026</option><option value="2027">2027</option></select>
+<h3>1. Hours your home is used for daycare</h3>
+<div class="tabs" role="tablist"><button id="tw" class="on" type="button">Typical week</button><button id="tt" type="button">I know my yearly total</button></div>
+<div id="weekly">
+<div class="row">
+<div><label for="days">Days open per week</label><input id="days" type="number" min="0" max="7" step="0.5" value="5"></div>
+<div><label for="hpd">Hours per day <small>(first child in to last child out)</small></label><input id="hpd" type="number" min="0" max="24" step="0.25" value="11"></div>
+<div><label for="weeks">Weeks open this year</label><input id="weeks" type="number" min="0" max="53" step="1" value="50"></div>
+<div><label for="prep">Prep, cleaning and paperwork hours per week <small>(no children present)</small></label><input id="prep" type="number" min="0" step="0.5" value="10"></div>
+</div></div>
+<div id="total" hidden>
+<label for="tothrs">Total daycare hours this year <small>(including prep and cleaning time)</small></label><input id="tothrs" type="number" min="0" step="1" value="3250">
+</div>
+<label for="avail">Days your home was available for daycare this year <small>(365 for the full year)</small></label>
+<input id="avail" type="number" min="1" max="366" value="365">
+<h3>2. Space used for daycare</h3>
+<div class="row">
+<div><label for="area">Total area of your home (sq ft)</label><input id="area" type="number" min="1" value="2000"></div>
+<div><label for="reg">Area used regularly for daycare, also used by family (sq ft)</label><input id="reg" type="number" min="0" value="1600"></div>
+<div><label for="excl">Area used ONLY for daycare (sq ft)</label><input id="excl" type="number" min="0" value="0"></div>
+<div><label for="costs">Optional: yearly rent or mortgage interest + utilities + insurance ($)</label><input id="costs" type="number" min="0" value="24000"></div>
+</div>
+<div class="result" aria-live="polite">
+<div class="muted">Your Time-Space percentage (Form 8829, line 7)</div>
+<div class="big" id="pct">–</div>
+<table>
+<tr><td>Line 4: hours used for daycare</td><td id="l4"></td></tr>
+<tr><td>Line 5: hours available</td><td id="l5"></td></tr>
+<tr><td>Line 6: time percentage</td><td id="l6"></td></tr>
+<tr><td>Space percentage</td><td id="sp"></td></tr>
+<tr><td>Estimated home-cost deduction</td><td id="ded"></td></tr>
+</table>
+<div id="stmtwrap" hidden><h3>Statement to attach to Form 8829</h3><div class="stmt" id="stmt"></div><button type="button" id="copy" class="link">Copy statement</button></div>
+</div>
+</section>
+
+<section class="card" aria-labelledby="meals">
+<h2 id="meals">Standard meal allowance estimate</h2>
+<p class="muted">For eligible children only (not your own children or relatives cared for as a favor). Up to 1 breakfast, 1 lunch, 1 dinner and 3 snacks per child per day.</p>
+<div class="row">
+<div><label for="loc">Where you live</label><select id="loc"><option value="0">Lower 48 states & DC</option><option value="1">Alaska</option><option value="2">Hawaii & U.S. territories</option></select></div>
+<div><label for="kids">Eligible children (average)</label><input id="kids" type="number" min="0" value="5"></div>
+<div><label for="mdays">Days of care per child this year</label><input id="mdays" type="number" min="0" max="366" value="250"></div>
+<div><label for="reimb">CACFP food program reimbursements received this year ($)</label><input id="reimb" type="number" min="0" value="0"></div>
+<div><label for="mix">Meals served each day</label><select id="mix"><option value="1,1,0,2" selected>Breakfast, lunch, 2 snacks</option><option value="1,1,0,1">Breakfast, lunch, 1 snack</option><option value="0,1,0,2">Lunch, 2 snacks</option><option value="1,1,1,3">Breakfast, lunch, dinner, 3 snacks</option></select></div>
+</div>
+<div class="result"><div class="muted">Estimated deductible meal allowance (after subtracting food program reimbursements)</div><div class="big" id="meal">–</div><div class="muted" id="mealrates"></div></div>
+</section>
+
+<section class="cta" id="organizer" hidden>
+<h2>Do your whole daycare tax return prep in one file</h2>
+<p>The <strong>Home Daycare Tax Organizer</strong> (Excel + Google Sheets) logs your hours, meals, income, expenses and mileage, then builds:</p>
+<ul><li>Your Time-Space % from a daily hours log</li><li>Your meal allowance by child and month, with the IRS daily limits checked</li><li>A check of whether the meal allowance or your actual food receipts gives the bigger deduction</li><li>A line-by-line Form 8829 and Schedule C summary for your tax preparer</li></ul>
+<a href="https://REPLACE-WITH-GUMROAD-URL" id="buy">Get the organizer →</a>
+</section>
+
+<section class="card">
+<h2>How the time-space percentage works</h2>
+<p><strong>Time percentage</strong> = hours your home is used for daycare ÷ hours available. A full year has 8,760 hours (24 × 365). If you started or stopped daycare partway through the year, use 24 × the days your home was available.</p>
+<p><strong>Space percentage</strong> = area used regularly for daycare ÷ total area of the home.</p>
+<p><strong>Time-Space percentage</strong> = time percentage × space percentage. You apply it to indirect home costs such as rent, mortgage interest, real estate taxes, utilities, insurance and repairs.</p>
+<p><strong>Rooms used only for daycare</strong> count at 100%. The Form 8829 instructions say to add the exclusive area's percentage of the home to the partly-used area's percentage multiplied by your time percentage, then attach a statement showing the math. This calculator writes that statement for you.</p>
+<p><strong>Prep and cleaning time:</strong> many child care tax specialists count hours spent on daycare work when no children are present, such as cleaning, meal prep and record keeping. Keep a log as proof. Leave this at 0 for a more conservative figure.</p>
+<h3>Example from IRS Publication 587</h3>
+<p>A provider uses a 1,600 sq ft basement in a 3,200 sq ft home for 12 hours a day, 5 days a week, 50 weeks a year: 3,000 of 8,760 hours (34.25%) × 50% space = 17.12%. Enter those numbers above to check.</p>
+</section>
+<section class="card" aria-labelledby="faq">
+<h2 id="faq">Frequently asked questions</h2>
+<h3>What is the time-space percentage for home daycare?</h3>
+<p>It is the share of your home's costs you can deduct as a family child care provider. Multiply the percentage of hours your home is used for daycare by the percentage of floor space used for daycare. It goes on line 7 of IRS Form 8829.</p>
+<h3>How many hours are in a year for Form 8829?</h3>
+<p>8,760 hours for a full year (24 hours times 365 days). If you started or stopped daycare during the year, use 24 times the number of days your home was available for daycare.</p>
+<h3>What if a room is used only for daycare?</h3>
+<p>Rooms used exclusively for daycare count at 100%. Add that area's percentage of the home to the partly-used area's percentage multiplied by your time percentage, and attach a statement showing the computation to Form 8829.</p>
+<h3>What are the 2026 standard meal allowance rates for daycare providers?</h3>
+<p>In the lower 48 states: breakfast $1.70, lunch or dinner $3.22 and snack $0.96 per eligible child, for up to one breakfast, one lunch, one dinner and three snacks a day. These match the USDA CACFP Tier I day care home rates in effect on December 31, 2025. If the food program reimbursed you for a meal, you can only deduct the amount above the reimbursement.</p>
+<h3>What are the 2027 rates?</h3>
+<p>In the lower 48 states: breakfast $1.74, lunch or dinner $3.31 and snack $0.98, the CACFP Tier I rates for July 2026 to June 2027.</p>
+</section>
+</main>
+<footer>
+This calculator gives estimates for planning, not tax advice. It follows IRS Publication 587 and the 2026 Instructions for Form 8829. Meal rates are the USDA CACFP Tier I day care home rates the IRS uses (2026: rates in effect December 31, 2025; 2027: rates in effect December 31, 2026). Confirm your figures with a tax professional before you file. Last updated December 2026.
+</footer>
+<script>
+const $=id=>document.getElementById(id);
+const RATES={2026:[[1.70,3.22,3.22,0.96],[2.72,5.22,5.22,1.55],[2.19,4.18,4.18,1.24]],2027:[[1.74,3.31,3.31,0.98],[2.79,5.36,5.36,1.59],[2.25,4.30,4.30,1.28]]};
+let mode="week";
+const n=id=>Math.max(0,parseFloat($(id).value)||0);
+const pct=x=>(x*100).toFixed(2)+"%";const num=x=>Math.round(x).toLocaleString();const usd=x=>"$"+Math.round(x).toLocaleString();
+function calc(){
+ const l5=Math.min(366,Math.max(1,n("avail")))*24;
+ let l4=mode==="week"?n("days")*n("hpd")*n("weeks")+n("prep")*n("weeks"):n("tothrs");
+ l4=Math.min(l4,l5);const t=l4/l5;const area=n("area")||1;const ex=Math.min(n("excl"),area);const rg=Math.min(n("reg"),area-ex);
+ const exP=ex/area,rgP=rg/area,bus=exP+rgP*t;
+ $("pct").textContent=pct(bus);$("l4").textContent=num(l4);$("l5").textContent=num(l5);$("l6").textContent=pct(t);
+ $("sp").textContent=ex>0?pct(exP)+" only-daycare + "+pct(rgP)+" shared":pct(rgP);
+ $("ded").textContent=n("costs")?usd(n("costs")*bus):"–";
+ $("stmtwrap").hidden=!(ex>0);
+ if(ex>0)$("stmt").textContent=`Line 7 computation.\nArea used exclusively for daycare: ${num(ex)} sq ft of ${num(area)} sq ft = ${pct(exP)}.\nArea used regularly but not exclusively for daycare: ${num(rg)} sq ft of ${num(area)} sq ft = ${pct(rgP)}, multiplied by the time percentage of ${pct(t)} (${num(l4)} of ${num(l5)} hours) = ${pct(rgP*t)}.\nTotal business percentage = ${pct(bus)}.`;
+ const r=RATES[$("year").value][+$("loc").value];const m=$("mix").value.split(",").map(Number);
+ const perDay=m[0]*r[0]+m[1]*r[1]+m[2]*r[2]+m[3]*r[3];
+ $("meal").textContent=usd(Math.max(0,perDay*n("kids")*n("mdays")-n("reimb")));
+ $("mealrates").textContent=`${$("year").value} rates: breakfast $${r[0].toFixed(2)}, lunch or dinner $${r[1].toFixed(2)}, snack $${r[3].toFixed(2)}.`;
+}
+$("ex").onclick=()=>{$("tw").click();const v={days:5,hpd:12,weeks:50,prep:0,avail:365,area:3200,reg:1600,excl:0};for(const k in v)$(k).value=v[k];calc()};
+$("copy").onclick=()=>navigator.clipboard&&navigator.clipboard.writeText($("stmt").textContent);
+$("tw").onclick=()=>{mode="week";$("tw").classList.add("on");$("tt").classList.remove("on");$("weekly").hidden=false;$("total").hidden=true;calc()};
+$("tt").onclick=()=>{mode="total";$("tt").classList.add("on");$("tw").classList.remove("on");$("weekly").hidden=true;$("total").hidden=false;calc()};
+document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",calc));calc();
+</script>
+</body>
+</html>

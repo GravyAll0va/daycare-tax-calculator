@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gravyall0va.github.io/daycare-tax-calculator/sitemap.xml
